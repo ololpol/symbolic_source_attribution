@@ -1,6 +1,6 @@
 # Symbolic Source Attribution for Irish Tunes
 
-This repository contains the code used for my Master's thesis: [An Examination of Output-based Attribution in the Context of Symbolic Traditional Music](https://kth.diva-portal.org/smash/record.jsf?dswid=-6543)
+This repository contains the code used for my Master's thesis: [An Examination of Output-based Attribution in the Context of Symbolic Traditional Music](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-392698)
 
 ## Overview
 
